@@ -14,7 +14,7 @@
 
 * [Installation Guide](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/How-To-Install-The-App)
 
-* [Upcoming Features](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Upcoming-features)
+* [Upcoming Features](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Upcoming-Features)
 
 * Documentation: 
   * Frontend
