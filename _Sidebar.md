@@ -2,9 +2,12 @@
 
 ***
 
+
+![Logo - Copy](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/assets/147892995/a5812ccd-97c4-4ac6-a9dc-4faccd0ab2e3)
+
 <H2>
 
-* [App Features](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/Features-of-the-app)
+* [App Features](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Features)
 
 * [[Video Installation and Use Guide]](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/VIDEO-USAGE-TUTORIAL)
 
