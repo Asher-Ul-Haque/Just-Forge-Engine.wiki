@@ -17,7 +17,7 @@
 * Documentation: 
   * [Game Engine](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Game-Engine-Documentation)
   * [Scenes](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Scene-Documentation)
-  * [Physics Engine](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Scene-Documentation)
+  * [Physics Engine](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Physics-Documentation)
   * [Management](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Management-Documentation)
   * [Entities](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Entities-Documentation)
 
