@@ -10,9 +10,7 @@
 
 * [App Features](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Features)
 
-* [[Video Installation and Use Guide]](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/VIDEO-USAGE-TUTORIAL)
-
-* [Installation Guide](https://github.com/Asher-Ul-Haque/Purrfect-Tube-Downloader/wiki/How-To-Install-The-App)
+* [Installation Guide](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Installation-Guide)
 
 * [Upcoming Features](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/Upcoming-Features)
 
