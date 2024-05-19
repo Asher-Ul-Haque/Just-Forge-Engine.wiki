@@ -9,6 +9,7 @@
 2. [PROJECT STRUCTURE](#project-structure)
 3. [PROPOSED FEATURES](#proposed-features)
 4. [ARCHITECTURE](#architecture)
+5. [DOCUMENTATION](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/DOCUMENTATION)
 
 ***
 
