@@ -104,4 +104,46 @@ _The related files are [memory.h](https://github.com/Asher-Ul-Haque/Just-Forge-E
   - MAX
 - All the functions of the memory system are exposed to the game developer and are recommended to be used for making games
 - You can allocate, free, copy, set, zero out memory and get the stats as a nice string
-- It is possible but warned against to allocate or free memory with no class or NONE class
+- It is possible but warned against allocating or free memory with no class or NONE class
+- The memory layer uses these tags to allocate, free and reallocate memory faster.
+
+***
+
+## Input System
+_The related files are [input.h](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/core/input.h) nad [input.c](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/core/input.c)_
+- The input system, much like other systems, works to make the engine agnostic of the input devices and operating system
+- The input devices have their possible inputs enumerated
+- The input layer provides a nice interface to the game developer
+  - Find out if a key or mouse button is pressed
+  - Find out if a key or mouse button was pressed
+  - Get the current and previous mouse position
+- The actual input is extracted from the platform layer and passed through these functions
+- The input is queried at the end of a frame, i.e. after the frame has been rendered and the game updated.
+
+***
+
+## Event system
+_The related files are [event.h](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/core/event.h) and [event.c](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/core/event.c)_
+- This is one of the most complex systems in place
+- First of all, there are event codes (0-255 reserved for the system). These codes tell the system what kind of event is being polled. Take, for example, EVENT_CODE_APPLICATION_QUIT, which tells the application to quit
+- Then, there is the event context. Which tells the system, hey we got this type of event (say key press) what is the context, what do we know about it (which key was pressed).
+- So the context is just data about that event. I have given 16 bytes to this context data. This could be divided into two numbers of 8 bytes, 4 numbers of 4 bytes, 8 numbers of 2 bytes or 16 numbers of 1 byte each. 
+- Now, you can register to listen for events and unregister when you don't want to listen anymore. You can also trigger an event
+- When you register or unregister, you are required to pass in as an argument, a callback function
+- The callback function must return a bool8, take in as input the event sender, event listener, event code and context. When the function returns TRUE, it is assumed that the event has been handled and it is killed of then, i.e. other listeners would not receive the event. If the callback function returns FALSE, the event will be received by other listeners if they exist
+- You can only add unique sender and listener pairs to register or unregister for an event.
+
+***
+
+# DATA STRUCTURES
+
+***
+
+## List
+_The related files are [list.h](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/dataStructures/list.h) and [list.c](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/blob/main/engine/src/dataStructures/list.c)_
+- The list data structure is better known as a vector or dynamic array from C++. I call it a list because of the mathematical significance of the term 'vector'
+- The list data structure is just an array of size_t or unsigned long long. The first three indices store the capacity (how many elements can be stored), length (how many elements are stored), and stride (how many bytes is one element in the array)
+- The list has functions like create, destroy, append, pop, insert, remove and some query functions to get a list's capacity, length and stride. Also, the list can be resized using a resize function. There are also functions to manually set the capacity, length and stride and, lastly, a function to reserve some amount of memory.
+- The list create function adds 3 to the list pointer to be used simply as an array and looped through. you can do list[0] and get the first element instead of the listCacity.
+- The pop and remove functions ask a pointer to update the value.
+- You can also change
