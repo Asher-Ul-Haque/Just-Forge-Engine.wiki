@@ -1,7 +1,7 @@
 # WELCOME TO THE JUST-FORGE ENGINE WIKI
 
 
-#### The Just Forge Engine is a 3D game engine written entirely in C with OpenGL/Vulkan/DirectX as the graphics library
+#### The Just Forge Engine is a 3D game engine written entirely in C with OpenGL/Vulkan/DirectX/Metal as the graphics library
 
 **TABLE OF CONTENTS**
 
@@ -10,6 +10,7 @@
 3. [PROPOSED FEATURES](#proposed-features)
 4. [ARCHITECTURE](#architecture)
 5. [DOCUMENTATION](https://github.com/Asher-Ul-Haque/Just-Forge-Engine/wiki/DOCUMENTATION)
+
 
 ***
 
